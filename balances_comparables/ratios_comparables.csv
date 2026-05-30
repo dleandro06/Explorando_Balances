@@ -1,0 +1,8 @@
+empresa,periodo,moneda,modelo,ventas,costo_usado,inventario_cierre,ar_cierre,ap_cierre,capital_trabajo,rotacion_inventario,dias_inventario,dso,dpo,ciclo_operativo,ciclo_efectivo,nota
+Monro,FY2025,USD,taller propio/red neumaticos,1195.334,777.689,181.467,11.752,322.642,-246.900,4.6,78.7,3.6,134.8,82.3,-52.5,"Costo de ventas incluye occupancy; inventario partes, aceite y neumaticos."
+Halfords,FY2025,GBP,retail autopartes + autocentres + B2B,1715.200,846.100,225.200,68.900,213.600,-56.700,3.7,99.8,14.1,98.4,113.9,15.5,"Costo usado: cost of sales; AR/AP son trade net/trade payables."
+Boyd Group,FY2024,USD,red propia collision repair,3070.342,1673.834,73.134,120.616,306.942,-164.351,22.1,16.5,15.8,70.5,32.3,-38.1,"Inventario incluye partes/materiales y work-in-process."
+Formula One Auto Centres,FY2025,GBP,red propia autocentres,94.083,31.214,2.774,0.382,14.625,-5.690,12.2,30.0,1.8,167.6,31.8,-135.8,"Costo usado: ventas menos gross profit; AP es trade creditors."
+Driven Brands,FY2024,USD,franquicias + tiendas propias mixtas,2339.588,1254.073,67.527,179.609,95.260,277.200,16.6,21.9,25.8,23.7,47.7,24.1,"Costo aproximado: company-operated + independently-operated + supply/other expenses; no comparable limpio."
+ZIGUP,FY2025,GBP,fleet rental + claims/services,1812.644,1414.745,28.509,378.147,202.595,59.446,42.4,8.6,80.5,50.3,89.1,38.8,"Inventario poco relevante: vehiculos para reventa + spare parts/consumables."
+AutoCanada,FY2024,CAD,concesionarias + parts/service,5351.672,4469.395,947.278,173.568,177.473,-282.576,4.3,85.8,13.5,17.0,99.3,82.3,"Inventario dominado por vehiculos; parts/accessories solo CAD 46.5m."
